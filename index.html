@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mr.Explorer | Tourism Website</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <!-- Navbar -->
+    <header>
+        
+        <nav class="navbar">
+            
+            <img src="https://i.ibb.co/Fk4BSsgC/logo1.png" class="logogo">
+            <h1 class="logo">Next <span>Journey</span></h1>
+            
+           <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#destinations">Destinations</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    <!-- 🔹 Search Bar -->
+    <div class="search-container">
+        <input type="text" id="search-bar" placeholder="Search destinations..." />
+        <button id="clear-search">×</button>
+    </div>
+</header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h2>Discover the World with Us</h2>
+            <p>Explore breathtaking destinations and create unforgettable memories.</p>
+            <a href="#destinations" class="btn">Explore Now</a>
+        </div>
+    </section>
+    <section id="seasonal-places">
+  <h2>Explore by Season</h2>
+  <div class="season-tabs">
+     <h1>Find Your Perfect Destination</h1>
+
+    <div id="season-filters">
+        <button class="filter-btn active" data-season="all">All</button>
+        <button class="filter-btn" data-season="summer">☀️ Summer</button>
+        <button class="filter-btn" data-season="monsoon/autumn">🌧️ Monsoon/Autumn</button>
+        <button class="filter-btn" data-season="winter">❄️ Winter</button>
+    </div>
+
+    <div id="destinations-container">
+        </div>
+
+    <script src="destinations.js"></script>
+    <script src="script.js"></script>
+  </div>
+
+  <div id="seasonal-cards" class="season-cards">
+    <!-- Cards will be injected here by JS -->
+  </div>
+</section>
+
+
+    <!-- Popular Destinations -->
+    <section id="destinations" class="destinations">
+        <h2>Popular Destinations</h2>
+        <div class="destinations-container">
+            <div class="card" data-destination="maldives" data-season="summer">
+                <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1173&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Maldives" />
+                <h3>Maldives</h3>
+            </div>
+            <div class="card" data-destination="himalayas" data-season="monsoon/autumn">
+                <img src="https://images.unsplash.com/photo-1607836046730-3317bd58a31b?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+
+" alt="Himalayas" />
+                <h3>Himalayas</h3>
+            </div>
+            <div class="card" data-destination="delhi" data-season="all">
+                <img src="https://images.unsplash.com/photo-1587474260584-136574528ed5?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+" alt="Delhi" />
+                <h3>New Delhi</h3>
+            </div>
+            <div class="card" data-destination="tajMahal" data-season="all">
+                <img src="https://plus.unsplash.com/premium_photo-1661885523029-fc960a2bb4f3?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="TajMahal" />
+                <h3>TajMahal</h3>
+            </div>
+            <div class="card" data-destination="chennai" data-season="all">
+                <img src="https://images.unsplash.com/photo-1661366698983-3cb843219300?q=80&w=1332&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Chennai" />
+                <h3>Chennai</h3>
+            </div>
+            <div class="card" data-destination="ooty" data-season="summer">
+                <img src="https://images.unsplash.com/photo-1491497895121-1334fc14d8c9?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Ooty" />
+                <h3>Ooty</h3>
+            </div>
+            <div class="card" data-destination="mumbai" data-season="all">
+                <img src="https://images.unsplash.com/photo-1660145416818-b9a2b1a1f193?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Mumbai" />
+                <h3>Mumbai</h3>
+            </div>
+             <div class="card" data-destination="ladakh" data-season="monsoon/autumn">
+                <img src="https://images.unsplash.com/photo-1600438831035-48f5f196d3bf?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Ladakh" />
+                <h3>Ladakh</h3>
+            </div>
+            <div class="card" data-destination="goa" data-season="summer">
+                <img src="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?q=80&w=1074&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Goa" />
+                <h3>Goa</h3>
+            </div>
+            <div class="card" data-destination="munnar" data-season="winter">
+                <img src="https://images.unsplash.com/photo-1591089101324-2280d9260000?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D", alt="Munnar" />
+                <h3>Munnar</h3>
+            </div>
+            <div class="card" data-destination="srinagar" data-season="monsoon/autumn">
+                <img src="https://images.unsplash.com/photo-1614591276564-7b3e69347a48?q=80&w=1174&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D", alt="Srinagar" />
+                <h3>Srinagar</h3>
+            </div>
+            <div class="card" data-destination="keralabackwaters" data-season="monsoon/autumn">
+                <img src="https://plus.unsplash.com/premium_photo-1697729438401-fcb4ff66d9a8?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D", alt="keralabackwaters" />
+                <h3>KelaraBackWater</h3>
+            </div>
+            <div class="card" data-destination="jaipur" data-season="winter">
+                <img src="https://images.unsplash.com/photo-1477587458883-47145ed94245?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D", alt="Jaipur" />
+                <h3>Jaipur</h3>
+            </div>
+            <div class="card" data-destination="bengaluru" data-season="all">
+                <img src="https://images.unsplash.com/photo-1596176530529-78163a4f7af2?q=80&w=1227&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D", alt="Bengaluru" />
+                <h3>Bengaluru</h3>
+            </div>
+
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="about-content">
+            <h2>About Us</h2>
+            <p>
+                At TravelExplore, we bring you the most amazing destinations across the globe.
+                From serene beaches to adventurous mountains, we plan your perfect getaway.
+            </p>
+            <a href="#contact" class="btn">Contact Us</a>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <h2>Contact Us</h2>
+        <p>Email: explorer@gmail.com</p>
+        <p>Phone: +91 0000000000</p>
+        <a href="explorer@gmail.com" class="btn">Send Email</a>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 Mr.Explorer | All Rights Reserved</p>
+    </footer>
+
+   <!-- Destination Info Modal -->
+<div id="destinationModal" class="modal">
+    <div class="modal-content">
+        <span class="close-btn">&times;</span>
+        <h2 id="modalTitle"></h2>
+        <img id="modalImage" src="" alt="Destination" />
+        <p id="modalDescription"></p>
+        
+        <!-- Travel Info -->
+        <div class="travel-info">
+            <h3>Travel & Living Details</h3>
+            <p><strong>Travel Expenses:</strong> <span id="travelCost"></span></p>
+            <p><strong>Living Expenses:</strong> <span id="livingCost"></span></p>
+            <p><strong>Best Time to Visit:</strong> <span id="bestTime"></span></p>
+            <p><strong>Popular Activities:</strong> <span id="activities"></span></p>
+        </div>
+
+        <!-- Google Maps -->
+        <div id="destination-map">
+            <iframe id="map-frame" width="100%" height="300" style="border:0;" allowfullscreen loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+        <div class="d-flex flex-row">
+         <!-- Get Directions Button -->
+        <a id="maps-link" 
+   href="#" 
+   target="_blank" 
+   class="floating-btn">
+   Get Directions
+        </a>
+        <!-- Agoda hotel search -->
+        <a id="hotel-link" target="_blank">
+        <button class="hotel-btn">Find Hotels</button>
+        </a>
+        <a id="bus-link" target="_blank">
+            <button class="bus-btn">Book Bus</button>
+        </a>
+        <a id="cost-link"  target="_blank" class="floating-btn">Total Cost</a> <!-- ✅ NEW -->
+        </div>
+    </div>
+</div>
+
+
+<script>
+function getDirections() {
+    if (navigator.geolocation) {
+        navigator.geolocation.getCurrentPosition(function(position) {
+            const latitude = position.coords.latitude;
+            const longitude = position.coords.longitude;
+            const destination = "Charminar,Hyderabad"; // Change your destination here
+            const url = `https://www.google.com/maps/dir/?api=1&origin=${latitude},${longitude}&destination=${destination}`;
+            window.open(url, "_blank");
+        });
+    } else {
+        alert("Geolocation is not supported by this browser.");
+    }
+}
+</script>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const busLink = document.getElementById("bus-link");
+  busLink.href = "https://www.redbus.in";   // main RedBus site
+});
+</script>
+
+ 
+
+
+    <!-- JavaScript -->
+    <script>
+        // Destination data with travel details
+        const destinations = {
+            maldives: {
+                title: "Maldives",
+                image: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1173&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D."
+
+                ,description: "The Maldives is famous for its white sandy beaches, turquoise waters, and luxurious resorts.",
+                travelCost: "₹45,000 - ₹70,000 (Round Trip)",
+                livingCost: "₹8,000 - ₹15,000 per night",
+                bestTime: "November - April",
+                activities: "Scuba diving, snorkeling, beach walks, island hopping",
+                map: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2885726.153783782!2d71.5184964889634!3d2.701606577337148!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x24b599bfaafb7bbd%3A0x414509e181956289!2sMaldives!5e0!3m2!1sen!2sin!4v1755766901012!5m2!1sen!2sin" 
+            },
+            himalayas: {
+                title: "Himalayas",
+                image: "https://images.unsplash.com/photo-1607836046730-3317bd58a31b?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+                description: "The Himalayas offer stunning mountain ranges, breathtaking treks, and spiritual retreats.",
+                travelCost: "₹10,000 - ₹25,000 (Round Trip)",
+                livingCost: "₹2,000 - ₹5,000 per night",
+                bestTime: "March - June, September - November",
+                activities: "Trekking, camping, wildlife photography, meditation retreats",
+                map: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14325612.908656113!2d65.01891086502191!3d28.76541345182616!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3995b9ebef1235bd%3A0x3ae1297b70640201!2sHimalayas!5e0!3m2!1sen!2sin!4v1755770051290!5m2!1sen!2sin"
+            },
+             delhi: {
+                title: "Delhi",
+                image: "https://images.unsplash.com/photo-1587474260584-136574528ed5?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+                description: "The capital of India, where centuries of history meet bustling markets, grand monuments, and diverse cuisines.",
+                travelCost: "₹2,500 - ₹10,000 (Round Trip from major Indian cities)",
+                livingCost: "₹2,000 - ₹7,000 per night",
+                bestTime: "October - March",
+                activities: "Red Fort, India Gate, Qutub Minar, Humayun's Tomb, Chandni Chowk food walk, Lotus Temple",
+                map: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14013.639768782527!2d77.20661591996282!3d28.61393916354647!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390cfd1f50cb1bb9%3A0xeffd9a34a95b8a52!2sNew%20Delhi!5e0!3m2!1sen!2sin!4v0000000000000"
+            },
+            tajMahal: {
+                title: "Taj Mahal, Agra",
+                image: "https://images.unsplash.com/photo-1548013146-72479768bada?q=80&w=1173&auto=format&fit=crop&ixlib=rb-4.1.0",
+                description: "A UNESCO World Heritage site and one of the Seven Wonders of the World, famous for its stunning white marble architecture and romantic history.",
+                travelCost: "₹3,000 - ₹8,000 (Round Trip from major Indian cities)",
+                livingCost: "₹1,500 - ₹5,000 per night",
+                bestTime: "October - March",
+                activities: "Guided tours, photography at sunrise, exploring Agra Fort and Mehtab Bagh",
+                map: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3559.122358129505!2d78.04215571436744!3d27.175144783001607!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39747130ccc317f5%3A0xb0b8cfb11610b8ff!2sTaj%20Mahal!5e0!3m2!1sen!2sin!4v0000000000000"
+            },
+            chennai: {
+                title: "Chennai",
+                image: "https://images.unsplash.com/photo-1661366698983-3cb843219300?q=80&w=1332&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+                description: "A coastal cultural hub famous for classical music, ancient temples, and Marina Beach.",
+                travelCost: "₹2,500 - ₹9,000 (Round Trip from major Indian cities)",
+                livingCost: "₹1,800 - ₹6,000 per night",
+                bestTime: "November - February",
+                activities: "Marina Beach, Kapaleeshwarar Temple, Fort St. George, Santhome Basilica, classical music concerts, South Indian cuisine tour",
+                map: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3890.555872338058!2d80.2784737!3d13.0826802!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a5265c22f5f1c37%3A0x75e294a2fd9d4530!2sChennai%2C%20Tamil%20Nadu!5e0!3m2!1sen!2sin!4v0000000000000"
+            },
+            ooty: {
+                title: "Ooty",
+                image: "https://images.unsplash.com/photo-1501785888041-af3ef285b470?q=80&w=1173&auto=format&fit=crop&ixlib=rb-4.1.0",
+                description: "Ooty (Udhagamandalam) is a charming hill station in the Nilgiris, known for misty tea gardens, rolling hills, a toy train, and cool weather — a peaceful escape from the plains.",
+                travelCost: "₹4,000 - ₹12,000 (Round Trip from major Indian cities)",
+                livingCost: "₹1,500 - ₹6,000 per night (guesthouses to mid-range hotels)",
+                bestTime: "October - March (cool & clear); March - June also pleasant for sightseeing",
+                activities: "Toy train ride, tea plantation visits, boating on Ooty Lake, trekking, botanical garden, photography",
+                map: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3919.1234567890123!2d76.6960!3d11.4064!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ba8590e0c7e1234%3A0xabcdef1234567890!2sOoty%2C%20Tamil%20Nadu%2C%20India!5e0!3m2!1sen!2sin!4v0000000000000"
+            },
+
+            mumbai: {
+                title: "Mumbai",
+                image: "https://images.unsplash.com/photo-1660145416818-b9a2b1a1f193?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+                description: "Mumbai, the 'City of Dreams', offers a perfect blend of beaches, nightlife, historical landmarks, and Bollywood glamour. From the Gateway of India to Marine Drive, there's something for everyone.",
+                travelCost: "₹5,000 - ₹15,000 (Round Trip)",
+                livingCost: "₹1,500 - ₹4,000 per night",
+                bestTime: "November - February",
+                activities: "Beach walks, street food tours, shopping, nightlife, Bollywood tours, historical sightseeing",
+                map: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d241316.70176810728!2d72.71412747332744!3d19.082482210877554!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7c6306644edc1%3A0x5da4ed8f8d648c69!2sMumbai%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1755833291803!5m2!1sen!2sin" 
+
+            },
+            ladakh: {
+                title: "Ladakh",
+                image: "https://images.unsplash.com/photo-1600438831035-48f5f196d3bf?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+                description: "Ladakh, often called the 'Land of High Passes', is famous for its breathtaking landscapes, serene monasteries, crystal-clear lakes, and thrilling adventures. It's a paradise for bikers, trekkers, and nature lovers.",
+                travelCost: "₹12,000 - ₹30,000 (Round Trip)",
+                livingCost: "₹2,500 - ₹6,000 per night",
+                bestTime: "May - September",
+                activities: "Bike trips, trekking, river rafting, monastery visits, camping by Pangong Lake, wildlife photography",
+                map: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3388038.885000629!2d74.80343160234074!3d33.97630407303886!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x38fd86bce37d7139%3A0xc6c2990fdad28ac7!2sLadakh!5e0!3m2!1sen!2sin!4v1755833913132!5m2!1sen!2sin",
+                seasons: ['summer']
+
+            },
+            goa: {
+                title: "Goa",
+                image: "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?q=80&w=1074&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+                description: "Goa, India's party capital, is famous for its stunning beaches, vibrant nightlife, Portuguese heritage, and water adventures. It’s the perfect destination for both relaxation and thrill-seekers.",
+                travelCost: "₹6,000 - ₹18,000 (Round Trip)",
+                livingCost: "₹1,500 - ₹5,000 per night",
+                bestTime: "November - February",
+                activities: "Beach parties, water sports, cruising, nightlife, flea markets, heritage walks",
+                map: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3954105.271476941!2d72.19270317415884!3d14.574503780204926!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bbfba106336b741%3A0xeaf887ff62f34092!2sGoa!5e0!3m2!1sen!2sin!4v1755834577198!5m2!1sen!2sin"
+
+            },
+            munnar: {
+                title: "Munnar",
+                image: "https://images.unsplash.com/photo-1591089101324-2280d9260000?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+                description: "Munnar, nestled in the Western Ghats of Kerala, is a serene hill station known for its lush tea plantations, misty valleys, and scenic waterfalls. It's a perfect getaway for nature lovers and honeymooners.",
+                travelCost: "₹7,000 - ₹20,000 (Round Trip)",
+                livingCost: "₹1,500 - ₹4,500 per night",
+                bestTime: "September - March",
+                activities: "Tea estate tours, trekking, wildlife spotting, boating, waterfall visits, camping",
+                map: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d31425.799283148208!2d77.04357823082628!3d10.080648911833439!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b0799794d099a6d%3A0x63250e5553c7e0c!2sMunnar%2C%20Kerala%20685612!5e0!3m2!1sen!2sin!4v1755835100634!5m2!1sen!2sin" 
+
+            },
+            srinagar: {
+                title: "Srinagar",
+                image: "https://images.unsplash.com/photo-1614591276564-7b3e69347a48?q=80&w=1174&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+                description: "Srinagar, the summer capital of Jammu and Kashmir, is renowned for its enchanting Dal Lake, picturesque houseboats, lush gardens, and snow-capped mountains. It's a paradise for nature lovers and honeymooners.",
+                travelCost: "₹10,000 - ₹28,000 (Round Trip)",
+                livingCost: "₹2,000 - ₹5,500 per night",
+                bestTime: "April - October",
+                activities: "Shikara rides, houseboat stays, Mughal garden tours, trekking, skiing in Gulmarg, local handicraft shopping",
+                map: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d211427.3456237745!2d74.64194387535127!3d34.10660844558226!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x38e1855686e3c5ef%3A0x66244b7cc1e305c6!2sSrinagar!5e0!3m2!1sen!2sin!4v1755835895078!5m2!1sen!2sin"
+
+            },
+            keralabackwaters: {
+                    title: "Kerala Backwaters",
+                    image: "https://plus.unsplash.com/premium_photo-1697729438401-fcb4ff66d9a8?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+                    description: "A network of serene lagoons and canals best explored on traditional houseboats.",
+                    travelCost: "₹5,000 - ₹12,000 (Round Trip)",
+                    livingCost: "₹2,000 - ₹7,000 per night",
+                    bestTime: "September - March",
+                    activities: "Houseboat cruise in Alleppey, bird watching, village tours, Ayurvedic massages",
+                    map: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3946.174272171644!2d76.33884811430078!3d9.498066593152814!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b089a3a5d2fbbfd%3A0x273bf01634e8c016!2sAlappuzha%2C%20Kerala!5e0!3m2!1sen!2sin!4v0000000000000"
+            },
+            jaipur: {
+                title: "Jaipur, Rajasthan",
+                image: "https://images.unsplash.com/photo-1477587458883-47145ed94245?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+                description: "Known as the Pink City, Jaipur is rich with royal palaces, colorful bazaars, and grand forts.",
+                travelCost: "₹4,000 - ₹10,000 (Round Trip)",
+                livingCost: "₹2,000 - ₹6,000 per night",
+                bestTime: "October - March",
+                activities: "Amber Fort, City Palace, Hawa Mahal, elephant rides, shopping in Johari Bazaar",
+                map: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3561.577432959078!2d75.78727061436619!3d26.912433683134527!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x396db3d9a4535c5b%3A0x8b11e12e7c3e5a6c!2sJaipur%2C%20Rajasthan!5e0!3m2!1sen!2sin!4v0000000000000"
+            },
+            bengaluru: {
+                title: "Bengaluru",
+                image: "https://images.unsplash.com/photo-1596176530529-78163a4f7af2?q=80&w=1227&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+                description: "Known as the Silicon Valley of India, Bengaluru blends modern tech parks, lively pubs, and lush gardens.",
+                travelCost: "₹2,000 - ₹9,000 (Round Trip from major Indian cities)",
+                livingCost: "₹2,000 - ₹6,000 per night",
+                bestTime: "October - February",
+                activities: "Lalbagh Botanical Garden, Cubbon Park, Nandi Hills, Bangalore Palace, microbrewery tours, shopping on Brigade Road",
+                map: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3890.195703956435!2d77.5945627!3d12.9715987!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae1670f8e26fdf%3A0x6f1e3b3a4e2ff6bb!2sBengaluru%2C%20Karnataka!5e0!3m2!1sen!2sin!4v0000000000000"
+            }
+            
+        };
+
+// ================= Modal Elements ==================
+const modal          = document.getElementById("destinationModal");
+const modalTitle     = document.getElementById("modalTitle");
+const modalImage     = document.getElementById("modalImage");
+const modalDescription = document.getElementById("modalDescription");
+const travelCost     = document.getElementById("travelCost");
+const livingCost     = document.getElementById("livingCost");
+const bestTime       = document.getElementById("bestTime");
+const activities     = document.getElementById("activities");
+const mapFrame       = document.getElementById("map-frame");
+const mapsLink       = document.getElementById("maps-link");
+const closeBtn       = document.querySelector(".close-btn");
+
+// ================= Show Modal on Card Click ==================
+document.querySelectorAll(".card").forEach(card => {
+    card.addEventListener("click", () => {
+        const key = card.getAttribute("data-destination");
+        const d   = destinations[key];
+        if (!d) return;
+
+        // Update modal content
+        modalTitle.textContent      = d.title;
+        modalImage.src              = d.image;
+        modalDescription.textContent= d.description;
+        travelCost.textContent      = d.travelCost;
+        livingCost.textContent      = d.livingCost;
+        bestTime.textContent        = d.bestTime;
+        activities.textContent      = d.activities;
+        mapFrame.src                = d.map;
+        mapsLink.href               = `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(d.title)}`;
+
+        modal.style.display = "block";
+        const hotelLink = document.getElementById("hotel-link");
+        hotelLink.href = `https://www.agoda.com/search?city=${encodeURIComponent(d.title)}`;
+
+    });
+});
+
+// Close modal on X button
+closeBtn.addEventListener("click", () => {
+    modal.style.display = "none";
+});
+
+// Close modal when clicking outside the modal
+window.addEventListener("click", e => {
+    if (e.target === modal) modal.style.display = "none";
+});
+
+// ================= Search Bar ==================
+const searchBar   = document.getElementById("search-bar");
+const clearBtn    = document.getElementById("clear-search");
+const cards       = document.querySelectorAll(".card");
+const destinationSection = document.querySelector(".destinations");
+
+searchBar.addEventListener("input", () => {
+    const term = searchBar.value.toLowerCase();
+    let anyMatch = false;
+
+    cards.forEach(card => {
+        const title = card.querySelector("h3").innerText.toLowerCase();
+        if (title.includes(term)) {
+            card.style.display = "block";
+            anyMatch = true;
+        } else {
+            card.style.display = "none";
+        }
+    });
+
+    // Show or hide the clear button
+    clearBtn.style.display = term ? "inline-block" : "none";
+
+    // Smooth scroll if results exist
+    if (term && anyMatch) {
+        destinationSection.scrollIntoView({ behavior: "smooth" });
+    }
+});
+
+// Clear button resets the search
+clearBtn.addEventListener("click", () => {
+    searchBar.value = "";
+    clearBtn.style.display = "none";
+    cards.forEach(card => card.style.display = "block");
+});
+// Wait for the page to load before running the script
+document.addEventListener('DOMContentLoaded', () => {
+
+    const destinationsContainer = document.getElementById('destinations-container');
+    const filterButtons = document.querySelectorAll('.filter-btn');
+
+    // Function to display destinations on the page
+    const displayDestinations = (filteredDestinations) => {
+        // First, clear the existing content
+        destinationsContainer.innerHTML = '';
+
+        // Loop through the filtered array and create a card for each destination
+        filteredDestinations.forEach(dest => {
+            const card = document.createElement('div');
+            card.className = 'destination-card'; // Add a class for styling
+
+            card.innerHTML = `
+                <img src="${dest.image}" alt="${dest.name}">
+                <h3>${dest.name}</h3>
+                <p>${dest.description}</p>
+            `;
+
+            destinationsContainer.appendChild(card);
+        });
+    };
+
+    // Add click event listeners to all filter buttons
+    filterButtons.forEach(button => {
+        button.addEventListener('click', () => {
+            const selectedSeason = button.getAttribute('data-season');
+
+            // Logic to filter the destinations
+            let filteredDestinations;
+            if (selectedSeason === 'all') {
+                filteredDestinations = destinations;
+            } else {
+                filteredDestinations = destinations.filter(dest => 
+                    dest.seasons.includes(selectedSeason)
+                );
+            }
+
+            // Update the display with the filtered list
+            displayDestinations(filteredDestinations);
+
+            // Optional: Style the active button
+            filterButtons.forEach(btn => btn.classList.remove('active'));
+            button.classList.add('active');
+        });
+    });
+
+    // Initially display all destinations when the page loads
+    displayDestinations(destinations);
+});
+document.addEventListener("DOMContentLoaded", () => {
+  const buttons = document.querySelectorAll(".filter-btn");
+  const cards   = document.querySelectorAll(".card");
+
+  buttons.forEach(btn => {
+    btn.addEventListener("click", () => {
+      // 1️⃣  Update active button styling
+      buttons.forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+
+      // 2️⃣  Read the season type
+      const season = btn.dataset.season;
+
+      // 3️⃣  Show / hide cards
+      cards.forEach(card => {
+        const cardSeason = card.dataset.season || "all";
+        if (season === "all" || cardSeason === season) {
+          card.style.display = "block";
+        } else {
+          card.style.display = "none";
+        }
+      });
+    });
+  });
+});
+const busLink = document.getElementById("bus-link");
+
+destinationCard.addEventListener("click"), () => {
+  const destCity = card.dataset.city;   // e.g. "Beijing"
+
+ const busLink = document.getElementById("bus-link");
+
+getUserCity().then(userCity => {
+    // userCity might be "" if permission denied
+    const fromCity = encodeURIComponent(userCity || "");
+    const toCity   = encodeURIComponent(d.title);
+
+    // RedBus search URL format
+    // Leaving 'fromCity' blank still opens RedBus search page with 'toCity' filled
+    busLink.href = `https://www.redbus.in/bus-tickets/${fromCity}-to-${toCity}-bus-tickets/`;
+});
+
+}
+
+
+</script>
+</body>
+</html>
